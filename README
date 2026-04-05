@@ -1,0 +1,10 @@
+Ex5_DB_Springboot
+Viết chương trình in ra dữ liệu của các bảng đã đã tạo ở trên (Ra console)
+- 1 yêu cầu sql ở ex03 là 1 hàm xử lý riêng ở lớp service
+- Sử dụng Data Access with JDBC để truy vấn đến CSDL
+ + Sử dụng JdbcTemplate
+ + NamedParameterJdbcTemplate
+ + Sử dụng SimpleJdbc
+- Sử dụng JPA để truy vấn đến CSDL
+- Có xử lý exception, validate dữ liệu
+- Xây dựng cấu trúc project tạo package theo tính năng, tách nhỏ phần xử lý ra nhiều file, nhiều hàm, có ghi chú giải thích xử lý ở từng hàm
